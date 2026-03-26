@@ -1,0 +1,27 @@
+# Large model files (too big for GitHub)
+models/distilbert/
+models/*.keras
+models/*.npy
+models/tensorboard/
+models/word2vec_insurance.model
+models/faiss_sbert.index
+
+# Large data files
+data/reviews_full.csv
+data/reviews_full.parquet
+data/reviews_raw.parquet
+data/zero_shot_sample.parquet
+
+# Raw source data
+Traduction avis clients/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.env
+
+# OS
+.DS_Store
+Thumbs.db

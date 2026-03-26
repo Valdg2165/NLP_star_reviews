@@ -1,0 +1,60 @@
+# Core data science
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.15.0
+
+# NLP & text processing
+nltk>=3.8.0
+spacy>=3.6.0
+textblob>=0.17.1
+wordcloud>=1.9.0
+contractions>=0.1.73
+
+# Classical ML
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+
+# Deep learning
+torch>=2.0.0
+tensorflow>=2.13.0
+
+# Transformers & HuggingFace
+transformers>=4.35.0
+sentence-transformers>=2.2.0
+datasets>=2.14.0
+
+# Word embeddings
+gensim>=4.3.0
+
+# Topic modeling
+bertopic>=0.15.0
+
+# Similarity search
+faiss-cpu>=1.7.4
+
+# LLM / RAG
+langchain>=0.1.0
+langchain-community>=0.0.20
+openai>=1.0.0
+
+# Spelling correction
+pyspellchecker>=0.7.2
+
+# Streamlit app
+streamlit>=1.28.0
+streamlit-option-menu>=0.3.6
+
+# Explainability
+shap>=0.43.0
+lime>=0.2.0.1
+
+# Jupyter
+jupytext>=1.15.0
+ipykernel>=6.25.0
+
+# Utilities
+tqdm>=4.66.0
+python-dotenv>=1.0.0
+openpyxl>=3.1.0
